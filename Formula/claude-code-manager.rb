@@ -2,8 +2,8 @@
 class ClaudeCodeManager < Formula
   desc "Terminal UI for browsing, managing, and resuming Claude Code sessions"
   homepage "https://github.com/sanjayginde/claude-code-manager"
-  url "https://github.com/sanjayginde/claude-code-manager/archive/refs/tags/v0.1.11.tar.gz"
-  sha256 "ffa3616263657dbb7d0e2f35008b26be8331f534bd0138cca831cd6247f0c859"
+  url "https://github.com/sanjayginde/claude-code-manager/archive/refs/tags/v0.1.12.tar.gz"
+  sha256 "ee434301bc944e2c3c1d4660eeca9d2e925b591c115f7f6ed254b53c4b87cb59"
   license "MIT"
   head "https://github.com/sanjayginde/claude-code-manager.git", branch: "main"
 
