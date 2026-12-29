@@ -1,6 +1,6 @@
 cask "dropshift" do
-  version "1.0.3"
-  sha256 "312efc003e7e101619ca9a60bd02e81e6f63f4f6451a7a90f36e2d12d5c12d48"
+  version "1.0.4"
+  sha256 "ad7b3fc4b0e61622a1c7d9e007b7d6f27a8e0503f8d8fa84e78a79a9c026362e"
 
   url "https://github.com/sanjayginde/dropshift/releases/download/v#{version}/Dropshift-#{version}.zip"
   name "Dropshift"
