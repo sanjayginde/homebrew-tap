@@ -1,6 +1,6 @@
 cask "converto" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.0.3"
+  sha256 "312efc003e7e101619ca9a60bd02e81e6f63f4f6451a7a90f36e2d12d5c12d48"
 
   url "https://github.com/sanjayginde/converto/releases/download/v#{version}/Converto-#{version}.zip"
   name "Converto"
